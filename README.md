@@ -4,7 +4,7 @@ Omnifood - 响应式交互网页项目
 
 🔗在线预览
 
-点击这里查看我的作品
+https://ywqguenin.github.io/TemperanceOmnifood/
 
 
 🛠️技术实现
